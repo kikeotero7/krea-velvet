@@ -1,7 +1,7 @@
 # Velvet Contour · forma de trabajar
 
 - Web de **Velvet Contour** (maquillaje a domicilio para novias, invitadas, madrinas y eventos). Cliente de KREAVANCE. La titular de la web es la clienta (Bea), no KREAVANCE: sus datos van en el aviso legal y la privacidad, nunca datos personales de clientas en el repo.
-- Web estática en GitHub Pages (`CNAME` → `velvet.kreadigitalstudio.es`). Sin servidor, sin base de datos, sin pagos. `prueba/`, `propuesta-b/` y `propuesta-b2/` solo redirigen a la web oficial (`noindex`).
+- Web estática en GitHub Pages (`CNAME` → `velvet.kreavance.es`). Sin servidor, sin base de datos, sin pagos. `prueba/`, `propuesta-b/` y `propuesta-b2/` solo redirigen a la web oficial (`noindex`).
 - Fuentes alojadas en la propia web (`fonts/`), nada de Google Fonts ni CDN. `video/` es un proyecto base de Remotion (no se publica en la web).
 - Antes de publicar: repasar la sección «Legal» (skill `krea-legal-apps`) y enseñar captura a Kike.
 
